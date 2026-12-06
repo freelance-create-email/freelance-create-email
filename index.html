@@ -18,8 +18,10 @@
 <div id="admin" class="card hidden"><h3>Panel admin</h3><h4>Persetujuan akun</h4><div id="usersdata"></div><h4>Review laporan</h4><div id="reportsdata"></div><h4>Tambah catatan honor</h4><div class="field"><label>Email freelancer</label><input id="pemail" type="email"></div><div class="field"><label>Jumlah honor (Rp)</label><input id="amount" type="number"></div><div class="field"><label>Keterangan</label><input id="note"></div><button class="btn" onclick="addPayment()">Simpan honor</button></div>
 </div></div><div class="notice">Versi demo lokal: belum memakai backend, OTP email, sinkronisasi pengguna, atau pembayaran sungguhan.</div></section>
 <footer class="footer">© 2026 FREELANCE CREATE EMAIL · Freelancer workspace</footer></main>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  const SUPABASE_URL = 'https://twdmcsgnmtdbaomafwcw.supabase.co';
+<script
+src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const SUPABASE_URL = 'https://twdmcsgnmtdbaomafwcw.supabase.co';
 const SUPABASE_KEY = 'sb_publishable__hiY7P2TxnLSTfZAQdOeRw_eMuc2InH';
 
 const supabaseClient = window.supabase.createClient(
