@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07111f">
+<title>FREELANCE CREATE EMAIL</title>
+<style>
+:root{--bg:#07111f;--panel:#101d30;--panel2:#14243a;--line:#263a55;--text:#edf4ff;--muted:#91a4bd;--blue:#4da3ff;--cyan:#65e0d2;--green:#45d49a;--red:#ff7185;--gold:#f6c76b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#12345a 0,transparent 35%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+button,input,textarea,select{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:11px 16px;background:linear-gradient(135deg,#2586ed,#4cafff);color:white;font-weight:700}button.secondary{background:#1a2b42;border:1px solid var(--line);color:var(--text)}button.danger{background:#512536;color:#ffdce2}button:disabled{opacity:.5;cursor:not-allowed}
+.wrap{max-width:1180px;margin:auto;padding:22px}.top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:26px}.brand{font-weight:900;letter-spacing:.08em}.brand span{color:var(--cyan)}.tag{font-size:11px;color:var(--cyan);letter-spacing:.18em;font-weight:800}
+.hero{display:grid;grid-template-columns:1.4fr .8fr;gap:20px;align-items:stretch}.panel,.card{background:linear-gradient(145deg,rgba(20,36,58,.96),rgba(12,24,40,.96));border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 16px 40px #0002}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.05;margin:12px 0}h2{margin:0 0 8px;font-size:22px}h3{margin:0 0 8px}p{color:var(--muted);margin:8px 0 18px}.muted{color:var(--muted)}.small{font-size:12px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}.stat{padding:17px;border-radius:16px;background:#0b192a;border:1px solid var(--line)}.stat strong{display:block;font-size:28px}.section{margin-top:22px}.auth{max-width:460px;margin:35px auto}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:13px;color:#c2d1e3}.field input,.field textarea,.field select{width:100%;padding:12px 13px;background:#091626;border:1px solid var(--line);border-radius:11px;color:var(--text);outline:none}.field input:focus,.field textarea:focus{border-color:var(--blue)}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}.hidden{display:none!important}.layout{display:grid;grid-template-columns:235px 1fr;gap:18px}.nav{align-self:start;position:sticky;top:15px}.nav button{display:block;width:100%;text-align:left;margin:7px 0;background:transparent;color:#c6d5e8;border:1px solid transparent}.nav button.active,.nav button:hover{background:#1a304b;border-color:var(--line);color:white}.content{min-width:0}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:14px}table{width:100%;border-collapse:collapse;min-width:570px}th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line);font-size:13px}th{color:#a9bed8;background:#0a192a}td{color:#e5eef9}.pill{display:inline-block;padding:4px 9px;border-radius:99px;font-size:11px;background:#233852;color:#cde5ff}.pill.ok{background:#123d34;color:#8df0c9}.pill.wait{background:#493b1b;color:#ffdf8c}.pill.no{background:#482333;color:#ffadbb}.notice{padding:13px 15px;border:1px solid #66502a;background:#2c2516;color:#f8dfa0;border-radius:12px;font-size:13px;margin-top:14px}.empty{padding:24px;text-align:center;color:var(--muted)}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#17334c;border:1px solid #3d668c;padding:12px 18px;border-radius:12px;z-index:5;max-width:90%;box-shadow:0 8px 30px #0008}.foot{text-align:center;color:#71849c;font-size:12px;padding:28px 0}.actions{display:flex;gap:7px;flex-wrap:wrap}
+@media(max-width:760px){.wrap{padding:14px}.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.layout{grid-template-columns:1fr}.nav{position:static;display:grid;grid-template-columns:repeat(2,1fr);gap:4px}.nav button{margin:0}.panel,.card{padding:17px}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}.top{align-items:flex-start}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="brand">FREELANCE <span>CREATE EMAIL</span><div class="tag">WORKSPACE PLATFORM</div></div>
+  <div class="row"><span id="connection" class="pill">Mode demo lokal</span><button id="topAction" class="secondary" onclick="showAuth()">Masuk</button></div>
+</header>
+
+<main id="home">
+ <section class="hero">
+  <div class="panel">
+   <div class="tag">FREELANCER MANAGEMENT PLATFORM</div>
+   <h1>Kerja lebih teratur.<br><span style="color:var(--cyan)">Hasil lebih terpantau.</span></h1>
+   <p>Satu tempat untuk mengirim laporan pekerjaan, memantau status, dan melihat catatan honor.</p>
+   <div class="row"><button onclick="showAuth('register')">Buat akun</button><button class="secondary" onclick="showAuth('login')">Masuk workspace</button></div>
+   <div class="notice">Versi ini adalah prototipe lokal. Data tersimpan di browser perangkat ini dan belum tersinkron antarperangkat atau mengirim email/OTP.</div>
+  </div>
+  <div class="panel">
+   <div class="tag">WORKSPACE FEATURES</div>
+   <div class="stat"><strong>01</strong><span class="muted">Dashboard aktivitas</span></div>
+   <div class="stat" style="margin-top:10px"><strong>24/7</strong><span class="muted">Akses melalui browser</span></div>
+   <div class="stat" style="margin-top:10px"><strong>Simple</strong><span class="muted">Tampilan profesional dan responsif</span></div>
+  </div>
+ </section>
+ <section class="grid">
+  <div class="card"><div class="tag">01 / DASHBOARD</div><h3>Dashboard Freelancer</h3><p class="small">Lihat ringkasan aktivitas dan status laporan.</p></div>
+  <div class="card"><div class="tag">02 / REPORT</div><h3>Laporan Pekerjaan</h3><p class="small">Kirim laporan pekerjaan untuk ditinjau admin.</p></div>
+  <div class="card"><div class="tag">03 / HISTORY</div><h3>Riwayat & Honor</h3><p class="small">Pantau laporan dan catatan honor.</p></div>
+ </section>
+</main>
+
+<section id="auth" class="auth panel hidden">
+ <div class="tag">ACCOUNT ACCESS</div><h2 id="authTitle">Masuk workspace</h2><p id="authDesc">Gunakan akun workspace kamu.</p>
+ <form id="authForm">
+  <div class="field"><label>Nama pengguna</label><input id="authName" autocomplete="username" placeholder="Nama kamu" required></div>
+  <div class="field"><label>Email</label><input id="authEmail" type="email" autocomplete="email" placeholder="nama@email.com" required></div>
+  <div class="field"><label>Password</label><input id="authPass" type="password" minlength="6" autocomplete="current-password" placeholder="Minimal 6 karakter" required></div>
+  <button id="authSubmit" type="submit">Masuk</button>
+ </form>
+ <p class="small">Belum punya akun? <a href="#" onclick="showAuth('register');return false" style="color:var(--cyan)">Daftar di sini</a> · <a href="#" onclick="showAuth('login');return false" style="color:var(--cyan)">Masuk</a></p>
+ <button class="secondary" onclick="goHome()">Kembali</button>
+</section>
+
+<section id="app" class="hidden">
+ <div class="row between" style="margin-bottom:15px"><div><div class="tag" id="roleTag">FREELANCER WORKSPACE</div><h2 id="hello">Halo!</h2><span class="muted small" id="userEmail"></span></div><button class="secondary" onclick="logout()">Keluar</button></div>
+ <div class="layout">
+  <aside class="nav card">
+   <button class="active" data-view="overview" onclick="view('overview',this)">▦ &nbsp; Dashboard</button>
+   <button data-view="report" onclick="view('report',this)">＋ &nbsp; Kirim laporan</button>
+   <button data-view="history" onclick="view('history',this)">◷ &nbsp; Riwayat laporan</button>
+   <button data-view="payments" onclick="view('payments',this)">◇ &nbsp; Riwayat honor</button>
+   <button id="adminNav" class="hidden" data-view="admin" onclick="view('admin',this)">⚙ &nbsp; Panel admin</button>
+  </aside>
+  <div class="content">
+   <section id="overview" class="card">
+    <div class="tag">OVERVIEW</div><h2>Ringkasan aktivitas</h2>
+    <div class="grid">
+     <div class="stat"><span class="muted small">Total laporan</span><strong id="statTotal">0</strong></div>
+     <div class="stat"><span class="muted small">Menunggu review</span><strong id="statPending">0</strong></div>
+     <div class="stat"><span class="muted small">Honor tercatat</span><strong id="statHonor">Rp0</strong></div>
+    </div>
+    <h3>Laporan terbaru</h3><div id="recentReports" class="empty">Belum ada data.</div>
+   </section>
+   <section id="report" class="card hidden">
+    <div class="tag">NEW SUBMISSION</div><h2>Kirim laporan pekerjaan</h2>
+    <form id="reportForm">
+     <div class="field"><label>Judul pekerjaan</label><input id="reportTitle" required maxlength="100" placeholder="Contoh: Desain banner promosi"></div>
+     <div class="field"><label>Tanggal pekerjaan</label><input id="reportDate" type="date" required></div>
+     <div class="field"><label>Jumlah / target (opsional)</label><input id="reportQty" placeholder="Contoh: 3 desain"></div>
+     <div class="field"><label>Deskripsi pekerjaan</label><textarea id="reportDesc" rows="4" required maxlength="1500" placeholder="Jelaskan pekerjaan yang sudah diselesaikan..."></textarea></div>
+     <button type="submit">Kirim laporan</button>
+    </form>
+   </section>
+   <section id="history" class="card hidden"><div class="tag">REPORT HISTORY</div><h2>Riwayat laporan</h2><div id="historyTable"></div></section>
+   <section id="payments" class="card hidden"><div class="tag">PAYMENT RECORDS</div><h2>Riwayat honor</h2><div id="paymentTable"></div></section>
+   <section id="admin" class="card hidden"><div class="tag">ADMIN CONTROL</div><h2>Panel admin</h2><p>Review laporan freelancer dan catat honor. Akun admin ditentukan dari email admin yang diatur di kode.</p><div id="adminReports"></div><div class="section"><h3>Tambah catatan honor</h3><form id="honorForm"><div class="field"><label>Email freelancer</label><input id="honorEmail" type="email" required></div><div class="field"><label>Jumlah honor (Rp)</label><input id="honorAmount" type="number" min="1" required></div><div class="field"><label>Keterangan</label><input id="honorNote" required></div><button type="submit">Simpan honor</button></form></div><div class="section"><h3>Daftar pengguna</h3><div id="userTable"></div></div></section>
+  </div>
+ </div>
+</section>
+<footer class="foot">© 2026 FREELANCE CREATE EMAIL · Freelancer workspace</footer>
+</div>
+<div id="toast" class="toast hidden"></div>
+
+<script>
+/* KONFIGURASI ADMIN: ganti dengan email akun admin yang benar. Jangan gunakan password admin di dalam kode. */
+const ADMIN_EMAIL = "admin@contoh.com";
+const STORE_KEY = "fce_workspace_v1";
+let users = [], reports = [], honors = [], me = null, authMode = "login";
+
+function loadData(){
+ try{const d=JSON.parse(localStorage.getItem(STORE_KEY)||"{}");users=d.users||[];reports=d.reports||[];honors=d.honors||[]}
+ catch(e){users=[];reports=[];honors=[]}
+}
+function saveData(){localStorage.setItem(STORE_KEY,JSON.stringify({users,reports,honors}))}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function money(n){return new Intl.NumberFormat("id-ID",{style:"currency",currency:"IDR",maximumFractionDigits:0}).format(Number(n)||0)}
+function toast(t){const el=document.getElementById("toast");el.textContent=t;el.classList.remove("hidden");setTimeout(()=>el.classList.add("hidden"),2800)}
+function showAuth(mode="login"){
+ authMode=mode;document.getElementById("home").classList.add("hidden");document.getElementById("app").classList.add("hidden");document.getElementById("auth").classList.remove("hidden");
+ document.getElementById("authTitle").textContent=mode==="register"?"Buat akun freelancer":"Masuk workspace";
+ document.getElementById("authDesc").textContent=mode==="register"?"Daftarkan akun untuk mulai mengirim laporan.":"Gunakan email dan password akun kamu.";
+ document.getElementById("authName").parentElement.classList.toggle("hidden",mode!=="register");
+ document.getElementById("authName").required=mode==="register";
+ document.getElementById("authSubmit").textContent=mode==="register"?"Daftar akun":"Masuk";
+}
+function goHome(){document.getElementById("auth").classList.add("hidden");document.getElementById("app").classList.add("hidden");document.getElementById("home").classList.remove("hidden")}
+function currentIsAdmin(){return !!me && me.email.toLowerCase()===ADMIN_EMAIL.toLowerCase()}
+function enterApp(){
+ document.getElementById("home").classList.add("hidden");document.getElementById("auth").classList.add("hidden");document.getElementById("app").classList.remove("hidden");
+ document.getElementById("topAction").textContent="Workspace";document.getElementById("hello").textContent="Halo, "+me.name+"!";document.getElementById("userEmail").textContent=me.email;
+ const admin=currentIsAdmin();document.getElementById("roleTag").textContent=admin?"ADMIN CONTROL":"FREELANCER WORKSPACE";document.getElementById("adminNav").classList.toggle("hidden",!admin);
+ refresh();view("overview",document.querySelector('[data-view="overview"]'));
+}
+document.getElementById("authForm").addEventListener("submit",e=>{
+ e.preventDefault();const name=document.getElementById("authName").value.trim(),email=document.getElementById("authEmail").value.trim().toLowerCase(),pass=document.getElementById("authPass").value;
+ if(authMode==="register"){
+  if(users.some(u=>u.email===email)){toast("Email sudah terdaftar.");return}
+  users.push({name,email,password:pass,created:new Date().toISOString()});saveData();me={name,email};toast("Akun demo berhasil dibuat.");
+ }else{
+  const u=users.find(x=>x.email===email&&x.password===pass);
+  if(!u){toast("Email atau password tidak cocok. Untuk prototipe, daftar akun terlebih dahulu.");return}
+  me={name:u.name,email:u.email};toast("Berhasil masuk.");
+ }
+ enterApp();
+});
+function logout(){me=null;document.getElementById("app").classList.add("hidden");document.getElementById("home").classList.remove("hidden");document.getElementById("topAction").textContent="Masuk";toast("Kamu sudah keluar.")}
+function view(v,btn){
+ ["overview","report","history","payments","admin"].forEach(id=>document.getElementById(id).classList.toggle("hidden",id!==v));
+ document.querySelectorAll(".nav button").forEach(b=>b.classList.remove("active"));if(btn)btn.classList.add("active");
+ if(v==="admin"&&!currentIsAdmin()){toast("Akses admin tidak tersedia.");view("overview",document.querySelector('[data-view="overview"]'))}
+}
+function mine(){return reports.filter(r=>currentIsAdmin()||r.email===me.email)}
+function statusPill(s){return s==="Disetujui"?'<span class="pill ok">Disetujui</span>':s==="Ditolak"?'<span class="pill no">Ditolak</span>':'<span class="pill wait">Menunggu</span>'}
+function table(rows,admin=false){
+ if(!rows.length)return '<div class="empty">Belum ada data.</div>';
+ const body=rows.map(r=>{
+  const action=admin ? (r.status==="Menunggu" ? `<button onclick="approve('${esc(r.id)}')">Setujui</button><button class="danger" onclick="reject('${esc(r.id)}')">Tolak</button>` : '<span class="muted small">Selesai review</span>') : '';
+  return `<tr><td>${esc(r.date)}</td>${admin?`<td>${esc(r.email)}</td>`:''}<td><b>${esc(r.title)}</b><div class="muted small">${esc(r.qty||'')}</div></td><td>${statusPill(r.status)}</td>${admin?`<td><div class="actions">${action}</div></td>`:''}</tr>`;
+ }).join('');
+ return `<div class="tablewrap"><table><thead><tr><th>Tanggal</th>${admin?'<th>Email</th>':''}<th>Pekerjaan</th><th>Status</th>${admin?'<th>Aksi</th>':''}</tr></thead><tbody>${body}</tbody></table></div>`;
+}
+function refresh(){
+ if(!me)return;const rs=mine(),hs=honors.filter(h=>currentIsAdmin()||h.email===me.email);
+ document.getElementById("statTotal").textContent=rs.length;document.getElementById("statPending").textContent=rs.filter(r=>r.status==="Menunggu").length;document.getElementById("statHonor").textContent=money(hs.reduce((a,h)=>a+Number(h.amount),0));
+ document.getElementById("recentReports").innerHTML=table(rs.slice().reverse().slice(0,4));
+ document.getElementById("historyTable").innerHTML=table(rs.slice().reverse());
+ document.getElementById("paymentTable").innerHTML=hs.length?'<div class="tablewrap"><table><thead><tr><th>Tanggal</th><th>Email</th><th>Jumlah</th><th>Keterangan</th></tr></thead><tbody>'+hs.slice().reverse().map(h=>'<tr><td>'+esc(h.date)+'</td><td>'+esc(h.email)+'</td><td>'+money(h.amount)+'</td><td>'+esc(h.note)+'</td></tr>').join("")+'</tbody></table></div>':'<div class="empty">Belum ada catatan honor.</div>';
+ if(currentIsAdmin()){
+  document.getElementById("adminReports").innerHTML=table(reports.slice().reverse(),true);
+  document.getElementById("userTable").innerHTML=users.length?'<div class="tablewrap"><table><thead><tr><th>Nama</th><th>Email</th><th>Terdaftar</th></tr></thead><tbody>'+users.map(u=>'<tr><td>'+esc(u.name)+'</td><td>'+esc(u.email)+'</td><td>'+new Date(u.created).toLocaleDateString("id-ID")+'</td></tr>').join("")+'</tbody></table></div>':'<div class="empty">Belum ada pengguna.</div>';
+ }
+}
+document.getElementById("reportDate").value=new Date().toISOString().slice(0,10);
+document.getElementById("reportForm").addEventListener("submit",e=>{
+ e.preventDefault();if(!me)return;reports.push({id:crypto.randomUUID?crypto.randomUUID():String(Date.now()),email:me.email,title:document.getElementById("reportTitle").value.trim(),date:document.getElementById("reportDate").value,qty:document.getElementById("reportQty").value.trim(),desc:document.getElementById("reportDesc").value.trim(),status:"Menunggu",created:new Date().toISOString()});saveData();e.target.reset();document.getElementById("reportDate").value=new Date().toISOString().slice(0,10);refresh();view("history",document.querySelector('[data-view="history"]'));toast("Laporan berhasil disimpan di perangkat ini.");
+});
+function approve(id){if(!currentIsAdmin())return;const r=reports.find(x=>x.id===id);if(r){r.status="Disetujui";saveData();refresh();toast("Laporan disetujui.")}}
+function reject(id){if(!currentIsAdmin())return;const r=reports.find(x=>x.id===id);if(r){r.status="Ditolak";saveData();refresh();toast("Laporan ditolak.")}}
+document.getElementById("honorForm").addEventListener("submit",e=>{
+ e.preventDefault();if(!currentIsAdmin())return;const email=document.getElementById("honorEmail").value.trim().toLowerCase(),amount=Number(document.getElementById("honorAmount").value),note=document.getElementById("honorNote").value.trim();
+ if(!users.some(u=>u.email===email)){toast("Email freelancer belum terdaftar.");return}
+ honors.push({email,amount,note,date:new Date().toISOString().slice(0,10)});saveData();e.target.reset();refresh();toast("Catatan honor tersimpan.");
+});
+loadData();
+</script>
+</body>
+</html>
